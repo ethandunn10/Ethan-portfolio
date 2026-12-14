@@ -35,7 +35,7 @@ export const projects: Project[] = [
     name: 'Rilo',
     icon: { src: '/img/icons/rilo-icon.png', alt: '' },
     tagline: 'An iPhone screen-time buddy. A panda that gets you off your phone and gives you something better to do instead.',
-    chips: ['Native iPhone app built', 'Apple Developer approved · Nov 2026', 'Next: Screen Time permission, then TestFlight', '42+ on the waitlist'],
+    chips: ['Native iPhone app', 'Live on TestFlight', 'Next: the App Store', '70+ on the waitlist'],
     links: [{ label: 'Join the waitlist', href: 'https://rilo.one' }],
     media: {
       phones: [
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     ],
     tools: ['Swift', 'SwiftUI', 'Screen Time API', 'Xcode', 'Claude Code'],
     results: [
-      { value: '42+', label: 'people on the waitlist' },
+      { value: '70+', label: 'people on the waitlist' },
       { value: '23', label: 'unlockable panda skins' },
     ],
     learned: [
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     ],
     card: {
       line: 'An iPhone screen-time buddy with a panda.',
-      chip: '42+ on the waitlist',
+      chip: '70+ on the waitlist',
       image: { src: '/img/rilo-home.webp', alt: 'Rilo home screen', phone: true },
     },
   },

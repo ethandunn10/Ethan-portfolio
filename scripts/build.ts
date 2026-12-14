@@ -360,7 +360,7 @@ function nowPage() {
         <ul class="goals">${now.goals.map((g) => `<li class="reveal${g.done ? ' is-done' : ''}">${icon(g.done ? 'circle-check' : 'circle', 26)}<span>${esc(g.label)}</span><span class="sr-only">${g.done ? ' (done)' : ' (not done yet)'}</span></li>`).join('')}</ul>`),
     block(`${secHead('trophy', 'Recent wins', 'wins')}
         <ol class="wins">${now.wins.map((w) => `<li class="reveal"><span class="win-when">${esc(w.when)}</span><span class="win-what">${icon('check', 20)}${esc(w.what)}</span></li>`).join('')}</ol>`),
-    block(`${secHead('instagram', 'Latest reels', 'latest-reels')}
+    block(`${secHead('instagram', 'My reels', 'my-reels')}
         ${reelCards(videos.reels).html}`),
     block(`${secHead('book-open', 'Currently learning', 'learning')}
         ${chips(now.learning, 'chips--big reveal')}`),

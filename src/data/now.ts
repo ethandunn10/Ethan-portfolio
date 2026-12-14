@@ -14,7 +14,7 @@ export type Focus = {
 };
 
 export const now = {
-  updated: '2026-11-23', // YYYY-MM-DD
+  updated: '2026-12-14', // YYYY-MM-DD
 
   intro: 'I’m Ethan. I’m 15, I build apps, and I post everything I learn along the way, including what flops. Here’s what has my attention this month.',
 
@@ -28,24 +28,25 @@ export const now = {
         { label: 'Panda buddy designed', state: 'done' },
         { label: 'iPhone app built', state: 'done' },
         { label: 'Apple Developer approved', state: 'done' },
-        { label: 'Screen Time permission', state: 'in-progress' },
-        { label: 'TestFlight', state: 'todo' },
-        { label: 'App Store', state: 'todo' },
+        { label: 'Screen Time permission', state: 'done' },
+        { label: 'TestFlight', state: 'done' },
+        { label: 'App Store', state: 'in-progress' },
       ],
-      chips: ['42+ on the waitlist'],
+      chips: ['On TestFlight', 'Almost on the App Store', '70+ on the waitlist'],
       buttons: [{ label: 'See Rilo', href: '/projects/rilo/' }, { label: 'rilo.one', href: 'https://rilo.one' }],
     },
     {
       icon: 'smartphone',
       label: 'Posting',
       headline: 'Reels about building apps young.',
-      chips: ['5.5K+ followers', '160K+ top reel', '500K+ views this month'],
+      chips: ['7K+ followers', '200K+ top reel', '500K+ views this month'],
       buttons: [{ label: 'Watch the videos', href: '/videos/' }],
     },
     {
       icon: 'briefcase',
       label: 'Working',
       headline: 'Making UGC and sponsored videos for tools I’d actually use.',
+      chips: ['50K+ views in a month for Whop'],
       buttons: [{ label: 'Work with me', href: '/work-with-me/' }],
     },
     {
@@ -65,12 +66,14 @@ export const now = {
 
   // done: true shows a filled black check and strikes the goal through
   goals: [
-    { label: 'Launch Rilo on TestFlight', done: false },
+    { label: 'Launch Rilo on TestFlight', done: true },
+    { label: 'Get Rilo on the App Store', done: false },
     { label: 'Launch my newsletter, Not Dunn Yet', done: false },
     { label: 'Start an internship at a YC company', done: false },
   ],
 
   wins: [
+    { when: 'Dec 2026', what: 'Rilo live on TestFlight' },
     { when: 'Nov 2026', what: 'Apple Developer approved' },
     { when: 'Nov 2026', what: '5th at NXT Build Sprint' },
     { when: 'Sept 2026', what: 'Hack the Track runner-up' },

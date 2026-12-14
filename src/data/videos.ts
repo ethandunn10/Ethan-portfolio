@@ -1,9 +1,9 @@
-// The /videos/ page (and the "Latest reels" row on /now/).
+// The /videos/ page (and the "My reels" row on /now/).
 import { TODO, type Maybe } from './todo.ts';
 
 export type Reel = {
   title: Maybe<string>;
-  views: Maybe<string>;        // "160K views"
+  views: Maybe<string>;        // "200K+ views"
   file: Maybe<string>;         // /assets/reels/reel1.mp4 (720p, under 8MB)
   poster: Maybe<string>;       // /assets/reels/reel1.jpg (first frame)
   width?: number;              // video size, sets the card's shape
@@ -15,8 +15,8 @@ export const videos = {
   intro: 'Reels and YouTube. I document building apps and growing an audience, including what flops.',
 
   stats: [
-    { icon: 'users', value: '5.5K+', label: 'Instagram followers' },
-    { icon: 'flame', value: '160K+', label: 'views on my top reel' },
+    { icon: 'users', value: '7K+', label: 'Instagram followers' },
+    { icon: 'flame', value: '200K+', label: 'views on my top reel' },
     { icon: 'eye', value: '500K+', label: 'views in the past month' },
   ],
   milestones: [
@@ -37,7 +37,7 @@ export const videos = {
   reels: [
     { // ScreenRecording_10-24-2026 20.mov
       title: 'Here’s the one tip you need to win your hackathons (I’m ungatekeeping)',
-      views: '160K+ views',
+      views: '200K+ views',
       file: '/assets/reels/reel1.mp4', poster: '/assets/reels/reel1.jpg', width: 1206, height: 678,
       instagramUrl: 'https://www.instagram.com/reel/De9WLDRCrQZ/',
     },
